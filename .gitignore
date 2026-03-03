@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Data
+data/cars.json
+
+# IDE
+.vscode/
+.idea/
